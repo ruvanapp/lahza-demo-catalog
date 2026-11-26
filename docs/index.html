@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="أثر في العتمة، الحكاية التجريبية على لحظة.">
+  <title>أثر في العتمة · لحظة</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, sans-serif;
+      background: #111218;
+      color: #f4eee7;
+      --gold: #f2ad63;
+      --muted: #c8bdaf;
+      --line: #393137;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+    .shell { inline-size: min(1080px, 100% - 44px); margin-inline: auto; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .65rem; padding-block: 1.1rem; }
+    .logo { display: inline-flex; align-items: center; gap: .65rem; font-size: 1.22rem; font-weight: 800; }
+    .mark { color: var(--gold); display: block; inline-size: 28px; block-size: 28px; }
+    .source { color: var(--muted); font-size: .86rem; text-underline-offset: .25rem; }
+    .hero {
+      display: grid;
+      min-block-size: 29rem;
+      align-items: end;
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      border-radius: 1.8rem;
+      border: 1px solid var(--line);
+      background: #201924;
+    }
+    .hero::before {
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      content: "";
+      background: linear-gradient(270deg, #171620 9%, #171620ed 36%, #17162000 100%),
+        url('media/cover.jpg') left 40% / 60% auto no-repeat;
+    }
+    .hero-text { padding: clamp(1.2rem, 6vw, 4.5rem); }
+    .genre { color: var(--gold); font-size: .94rem; margin: 0 0 .65rem; }
+    h1 { font-size: clamp(2.4rem, 8vw, 5rem); line-height: 1.12; margin: 0; }
+    .description { max-inline-size: 27rem; color: var(--muted); font-size: 1.02rem; line-height: 1.8; }
+    section { margin-block: 2.6rem 3.5rem; }
+    h2 { font-size: 1.55rem; margin: 0 0 1.1rem; }
+    #episodes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: .72rem; }
+    .episode { min-block-size: 4.2rem; border: 1px solid var(--line); border-radius: 1rem; text-align: start;
+      padding: 1rem; color: inherit; background: #1b1b24; font: inherit; cursor: pointer;
+      display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+    .episode:hover, .episode[aria-pressed="true"] { border-color: var(--gold); background: #2b2227; }
+    .play { color: var(--gold); }
+    video { display: block; block-size: min(34rem, 67dvh); max-inline-size: 100%;
+      border-radius: 1rem; background: #060608; margin: 1rem auto 0; }
+    :is(video, p)[hidden] { display: none; }
+    @media (max-width: 600px) {
+      .hero { min-block-size: 24rem; }
+      .hero::before { background: linear-gradient(0deg, #171620 6%, #171620bd 40%, #17162000 82%),
+          url('media/cover.jpg') center 34% / 100% auto no-repeat; }
+      .description { margin-block-end: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <span class="logo"><svg class="mark" aria-hidden="true" viewBox="0 0 32 32" fill="none"><rect x="2" y="2" width="28" height="28" rx="10" stroke="currentColor" stroke-width="2.6"/><path d="M13 10l9 6-9 6z" fill="currentColor"/></svg>لحظة</span>
+    <a class="source" href="catalog.json">ملف الكتالوج</a>
+  </header>
+  <main class="shell">
+    <div class="hero">
+      <div class="hero-text">
+        <p class="genre" id="genre">غموض</p>
+        <h1 id="title">أثر في العتمة</h1>
+        <p class="description" id="description">حكاية قصيرة تبدأ بخطوة في زقاق هادئ، حيث يكفي تفصيل صغير لتغيير مسار الليلة.</p>
+      </div>
+    </div>
+    <section aria-labelledby="episode-heading">
+      <h2 id="episode-heading">الحلقات</h2>
+      <p id="status" role="status">جاري تحميل الحلقات…</p>
+      <div id="episodes"></div>
+      <video id="player" playsinline controls preload="none" hidden></video>
+    </section>
+  </main>
+  <script>
+    const status = document.getElementById('status');
+    const player = document.getElementById('player');
+    const list = document.getElementById('episodes');
+
+    function showEpisode(episode, button) {
+      for (const item of list.children) item.setAttribute('aria-pressed', String(item === button));
+      status.hidden = true;
+      player.setAttribute('aria-label', episode.title);
+      player.src = episode.url;
+      player.hidden = false;
+      player.play().catch(() => {});
+    }
+
+    player.addEventListener('error', () => {
+      status.textContent = 'تعذّر تشغيل الحلقة. يمكنك المحاولة مرة أخرى.';
+      status.hidden = false;
+    });
+
+    fetch('catalog.json', { cache: 'no-store' })
+      .then(response => {
+        if (!response.ok) throw new Error('Catalog unavailable');
+        return response.json();
+      })
+      .then(catalog => {
+        const series = catalog.shows[0];
+        document.getElementById('title').textContent = series.title;
+        document.getElementById('genre').textContent = series.genre;
+        document.getElementById('description').textContent = series.description;
+        for (const episode of series.episodes) {
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.className = 'episode';
+          button.setAttribute('aria-pressed', 'false');
+          button.append(episode.title);
+          const icon = document.createElement('span');
+          icon.className = 'play';
+          icon.setAttribute('aria-hidden', 'true');
+          icon.textContent = '▶';
+          button.append(icon);
+          button.addEventListener('click', () => showEpisode(episode, button));
+          list.append(button);
+        }
+        status.hidden = Boolean(list.children.length);
+        status.textContent = 'لا توجد حلقات منشورة حاليًا.';
+      })
+      .catch(() => {
+        status.textContent = 'تعذّر تحميل الحلقات. حدّث الصفحة للمحاولة مرة أخرى.';
+        status.hidden = false;
+      });
+  </script>
+</body>
+</html>

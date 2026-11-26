@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "shows": [
+    {
+      "id": "athar-fi-alatma",
+      "title": "أثر في العتمة",
+      "genre": "غموض",
+      "description": "حكاية قصيرة تبدأ بخطوة في زقاق هادئ، حيث يكفي تفصيل صغير لتغيير مسار الليلة.",
+      "episodes": [
+        {
+          "id": "bab-fi-akher-elzoqaq",
+          "title": "باب في آخر الزقاق",
+          "url": "https://ruvanapp.github.io/lahza-demo-catalog/media/episode-1.mp4"
+        }
+      ]
+    }
+  ]
+}
