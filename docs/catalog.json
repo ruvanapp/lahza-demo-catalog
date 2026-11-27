@@ -108,7 +108,7 @@
       "title": "Thor’s Forgotten Brother: Rise of the Outcast",
       "genre": "أكشن وفانتازيا",
       "synopsis": "يخفي آندي إرثه الإلهي قبل أن تكشف اختبارات الفرسان قوته ويظهر ثور ولوكي.",
-      "description": "يخفي آندي إرثه الإلهي قبل أن تكشف اختبارات الفرسان قوته ويظهر ثور ولوكي.\nالدفعة الأولى تضم الأجزاء 01–10 من أصل ٥٩ جزءًا متساويًا بالوقت.\nمصدر النسخة: Stardust TV / Grand Theater\nhttps://www.youtube.com/watch?v=BY67qg_cy8Y",
+      "description": "يخفي آندي إرثه الإلهي قبل أن تكشف اختبارات الفرسان قوته ويظهر ثور ولوكي.\nالنسخة المجمّعة كاملة ومقسّمة إلى ٥٩ جزءًا متساويًا بالوقت.\nمصدر النسخة: Stardust TV / Grand Theater\nhttps://www.youtube.com/watch?v=BY67qg_cy8Y",
       "posterUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/series/thors-forgotten-brother.jpg",
       "backdropUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/series/thors-forgotten-brother.jpg",
       "episodes": [
@@ -161,6 +161,251 @@
           "id": "part-10",
           "title": "الجزء 10",
           "url": "https://vz-ba595901-8fb.b-cdn.net/178da059-37e2-4bdf-8c8c-1c99b65199a4/playlist.m3u8"
+        },
+        {
+          "id": "part-11",
+          "title": "الجزء 11",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/3753dcc9-73e8-4b20-b48d-b27f4c5ca51d/playlist.m3u8"
+        },
+        {
+          "id": "part-12",
+          "title": "الجزء 12",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/b9c00e85-a1bd-4269-8b7f-41f960a1d9fd/playlist.m3u8"
+        },
+        {
+          "id": "part-13",
+          "title": "الجزء 13",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/30885881-a034-4067-9c68-f739be7a9a7d/playlist.m3u8"
+        },
+        {
+          "id": "part-14",
+          "title": "الجزء 14",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/c20bce05-e9c7-461c-9c5d-f0a8e215c46f/playlist.m3u8"
+        },
+        {
+          "id": "part-15",
+          "title": "الجزء 15",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/bfb99ecc-893a-4264-a367-cca1c5102eda/playlist.m3u8"
+        },
+        {
+          "id": "part-16",
+          "title": "الجزء 16",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/5ff3c25f-8ec5-4bb8-9b2f-5f5dd5b69f25/playlist.m3u8"
+        },
+        {
+          "id": "part-17",
+          "title": "الجزء 17",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/3eaf2421-ac1e-4545-8334-121025a46c20/playlist.m3u8"
+        },
+        {
+          "id": "part-18",
+          "title": "الجزء 18",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/5e084172-51c8-47f1-9764-6a521245126b/playlist.m3u8"
+        },
+        {
+          "id": "part-19",
+          "title": "الجزء 19",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/63cf9af3-adb9-4c10-a58f-67fc8d373339/playlist.m3u8"
+        },
+        {
+          "id": "part-20",
+          "title": "الجزء 20",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/8466dbf4-b394-451c-b0db-b3b384c15dc6/playlist.m3u8"
+        },
+        {
+          "id": "part-21",
+          "title": "الجزء 21",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/a9c5cfbb-575c-4812-ab48-45ecffd5d885/playlist.m3u8"
+        },
+        {
+          "id": "part-22",
+          "title": "الجزء 22",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/f04e77c2-c032-4176-aab0-fa74254cd5ce/playlist.m3u8"
+        },
+        {
+          "id": "part-23",
+          "title": "الجزء 23",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/dd5e9fff-65c2-4050-bca4-cca28e331e7d/playlist.m3u8"
+        },
+        {
+          "id": "part-24",
+          "title": "الجزء 24",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/a8ac1b16-7228-4d95-a8c4-9bc964c7feee/playlist.m3u8"
+        },
+        {
+          "id": "part-25",
+          "title": "الجزء 25",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/2dc5e137-e8bb-4978-a7a2-48a16a168832/playlist.m3u8"
+        },
+        {
+          "id": "part-26",
+          "title": "الجزء 26",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/666a9747-ddbb-416e-bcbc-b6f302b37258/playlist.m3u8"
+        },
+        {
+          "id": "part-27",
+          "title": "الجزء 27",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/2d0faceb-0c53-4ca0-9015-3a151f0a4262/playlist.m3u8"
+        },
+        {
+          "id": "part-28",
+          "title": "الجزء 28",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/01332edb-4ea4-49ed-aff8-6d07e3637488/playlist.m3u8"
+        },
+        {
+          "id": "part-29",
+          "title": "الجزء 29",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/fb8bbe79-1025-486c-8d86-4c8c6e57fb12/playlist.m3u8"
+        },
+        {
+          "id": "part-30",
+          "title": "الجزء 30",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/6cabf670-b4d9-4eb8-9d89-52dd8795c1db/playlist.m3u8"
+        },
+        {
+          "id": "part-31",
+          "title": "الجزء 31",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/39113698-520b-4c20-98fd-4ebda67ae57d/playlist.m3u8"
+        },
+        {
+          "id": "part-32",
+          "title": "الجزء 32",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/9c14d4e2-c1ae-486a-acf8-7787bafe4529/playlist.m3u8"
+        },
+        {
+          "id": "part-33",
+          "title": "الجزء 33",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/57292889-c0c6-4fb1-b62f-115be32a7073/playlist.m3u8"
+        },
+        {
+          "id": "part-34",
+          "title": "الجزء 34",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/9869d405-67a1-4ef6-817c-7985d8a7b7a0/playlist.m3u8"
+        },
+        {
+          "id": "part-35",
+          "title": "الجزء 35",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/e34136c2-ad44-4128-849e-cf46ea00b1d1/playlist.m3u8"
+        },
+        {
+          "id": "part-36",
+          "title": "الجزء 36",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/59f07f5e-b684-49de-a4c1-26565b1a8309/playlist.m3u8"
+        },
+        {
+          "id": "part-37",
+          "title": "الجزء 37",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/725059b8-4594-4005-8b39-4cc182d0440f/playlist.m3u8"
+        },
+        {
+          "id": "part-38",
+          "title": "الجزء 38",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/19679b0e-d72e-4e52-8998-7500befdecd1/playlist.m3u8"
+        },
+        {
+          "id": "part-39",
+          "title": "الجزء 39",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/1479d108-0287-4122-8c92-bd047f24c6fa/playlist.m3u8"
+        },
+        {
+          "id": "part-40",
+          "title": "الجزء 40",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/f3781d6d-1e80-459f-ba40-381e75a40ba2/playlist.m3u8"
+        },
+        {
+          "id": "part-41",
+          "title": "الجزء 41",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/5a4f9ce5-51b9-4818-8fe2-943000752cc2/playlist.m3u8"
+        },
+        {
+          "id": "part-42",
+          "title": "الجزء 42",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/cdc125cd-088e-4237-9f30-38164cb6aa48/playlist.m3u8"
+        },
+        {
+          "id": "part-43",
+          "title": "الجزء 43",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/6e2d6348-15ff-4bda-ad09-7f43e1b15511/playlist.m3u8"
+        },
+        {
+          "id": "part-44",
+          "title": "الجزء 44",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/483d85cf-fee6-448e-9ba1-95e81352d5fe/playlist.m3u8"
+        },
+        {
+          "id": "part-45",
+          "title": "الجزء 45",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/5193a97c-941d-4791-b49d-c44ea5166a3b/playlist.m3u8"
+        },
+        {
+          "id": "part-46",
+          "title": "الجزء 46",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/0dbe9427-5601-498f-8f58-f428ca9e51cc/playlist.m3u8"
+        },
+        {
+          "id": "part-47",
+          "title": "الجزء 47",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/860611da-7b84-4531-93e0-2e3490337a2f/playlist.m3u8"
+        },
+        {
+          "id": "part-48",
+          "title": "الجزء 48",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/deb1afb2-b761-4c63-83c6-4ff443d1b6c0/playlist.m3u8"
+        },
+        {
+          "id": "part-49",
+          "title": "الجزء 49",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/0dfb7d61-135f-4e16-96bb-3f00417e1fb0/playlist.m3u8"
+        },
+        {
+          "id": "part-50",
+          "title": "الجزء 50",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/80f9ffb2-f9e9-487b-9420-f645bf5f7fd8/playlist.m3u8"
+        },
+        {
+          "id": "part-51",
+          "title": "الجزء 51",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/1fe3b3d3-537f-4895-abd5-c10665286cb3/playlist.m3u8"
+        },
+        {
+          "id": "part-52",
+          "title": "الجزء 52",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/d70b8a57-e878-48d7-9a74-da112ce6a57a/playlist.m3u8"
+        },
+        {
+          "id": "part-53",
+          "title": "الجزء 53",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/2ad64959-8354-4c97-869e-9e98c4691e1a/playlist.m3u8"
+        },
+        {
+          "id": "part-54",
+          "title": "الجزء 54",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/8e246e66-24b5-437f-b5fb-3aab4d14622a/playlist.m3u8"
+        },
+        {
+          "id": "part-55",
+          "title": "الجزء 55",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/8bd3c296-21e8-4928-8c52-d06821e73d6f/playlist.m3u8"
+        },
+        {
+          "id": "part-56",
+          "title": "الجزء 56",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/4dee70c5-485d-442b-9a5a-9054771fd7cf/playlist.m3u8"
+        },
+        {
+          "id": "part-57",
+          "title": "الجزء 57",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/2eb9dec7-ed49-40c9-8c5f-04ea55853e3f/playlist.m3u8"
+        },
+        {
+          "id": "part-58",
+          "title": "الجزء 58",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/a8c0970c-87e1-46b1-9453-042ffd7212f6/playlist.m3u8"
+        },
+        {
+          "id": "part-59",
+          "title": "الجزء 59",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/24063af2-f9f7-44d5-a839-093b9c120046/playlist.m3u8"
         }
       ]
     }
