@@ -48,6 +48,60 @@
       "creditsUrl": "https://ruvanapp.github.io/lahza-demo-catalog/caminandes.html",
       "posterUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/caminandes/poster.jpg",
       "backdropUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/caminandes/gran-dillama.jpg"
+    },
+    {
+      "id": "spring-film",
+      "title": "Spring",
+      "genre": "أنيميشن · مغامرة",
+      "description": "راعية صغيرة وكلبها يواجهان أرواحًا قديمة في الجبال لإعادة دورة الفصول.\n© Blender Foundation | cloud.blender.org/spring. Blender Animation Studio. Written and directed by Andy Goralczyk. Produced by Francesco Siddi. Music by Torin Borrowdale. Sound design by Sander Houtman.\nCC BY 4.0\nhttps://ruvanapp.github.io/lahza-demo-catalog/credits/spring-film.html",
+      "synopsis": "راعية صغيرة وكلبها يواجهان أرواحًا قديمة في الجبال لإعادة دورة الفصول.",
+      "creditsUrl": "https://ruvanapp.github.io/lahza-demo-catalog/credits/spring-film.html",
+      "posterUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/animation/spring-film.jpg",
+      "backdropUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/animation/spring-film.jpg",
+      "episodes": [
+        {
+          "id": "spring-film-full",
+          "title": "Spring · الفيلم الكامل",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/982815d9-bec5-47cf-b14d-f92ab06def14/playlist.m3u8",
+          "thumbnailUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/animation/spring-film.jpg"
+        }
+      ]
+    },
+    {
+      "id": "memories-film",
+      "title": "Memories",
+      "genre": "أنيميشن · خيال علمي",
+      "description": "بحّار صغير يلتقط صورًا بكاميرا قديمة وسط عالم غمرته المياه.\n© Solal Girardin. Animation by Solal Girardin, Ewen Crignou and Clarisse Prevot. Coloring by Solal Girardin, Ewen Crignou, Clarisse Prevot and Ludivine Gouhier. Sound by Adrien Gaudin. Voice by Aliénor Doublet.\nCC BY 3.0\nhttps://ruvanapp.github.io/lahza-demo-catalog/credits/memories-film.html",
+      "synopsis": "بحّار صغير يلتقط صورًا بكاميرا قديمة وسط عالم غمرته المياه.",
+      "creditsUrl": "https://ruvanapp.github.io/lahza-demo-catalog/credits/memories-film.html",
+      "posterUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/animation/memories-film.jpg",
+      "backdropUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/animation/memories-film.jpg",
+      "episodes": [
+        {
+          "id": "memories-film-full",
+          "title": "Memories · الفيلم الكامل",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/df0aced4-a39d-4626-bb6a-6e94b8b714b9/playlist.m3u8",
+          "thumbnailUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/animation/memories-film.jpg"
+        }
+      ]
+    },
+    {
+      "id": "the-day-i-helped-save-the-world",
+      "title": "The Day I Helped Save The World",
+      "genre": "أنيميشن · أكشن",
+      "description": "ولد وكلبه يواجهان مخلوقات غريبة وتجربة غامضة في مغامرة خيال علمي بتقنية إيقاف الحركة.\nGary Mirabelle. Written, directed and produced by Gary Mirabelle, who also operated the camera, made the models, and composed and performed the music.\nCC BY 3.0\nhttps://ruvanapp.github.io/lahza-demo-catalog/credits/the-day-i-helped-save-the-world.html",
+      "synopsis": "ولد وكلبه يواجهان مخلوقات غريبة وتجربة غامضة في مغامرة خيال علمي بتقنية إيقاف الحركة.",
+      "creditsUrl": "https://ruvanapp.github.io/lahza-demo-catalog/credits/the-day-i-helped-save-the-world.html",
+      "posterUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/animation/the-day-i-helped-save-the-world.jpg",
+      "backdropUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/animation/the-day-i-helped-save-the-world.jpg",
+      "episodes": [
+        {
+          "id": "the-day-i-helped-save-the-world-full",
+          "title": "The Day I Helped Save The World · الفيلم الكامل",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/3cebe8ba-e7ed-4ba0-8627-40ac874d40e3/playlist.m3u8",
+          "thumbnailUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/animation/the-day-i-helped-save-the-world.jpg"
+        }
+      ]
     }
   ]
 }
