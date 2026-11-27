@@ -28,19 +28,26 @@
         {
           "id": "llama-drama",
           "title": "Llama Drama",
-          "url": "https://vz-ba595901-8fb.b-cdn.net/6639281b-424b-44d2-ab2d-584a0d6cea25/playlist.m3u8"
+          "url": "https://vz-ba595901-8fb.b-cdn.net/6639281b-424b-44d2-ab2d-584a0d6cea25/playlist.m3u8",
+          "thumbnailUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/caminandes/llama-drama.jpg"
         },
         {
           "id": "gran-dillama",
           "title": "Gran Dillama",
-          "url": "https://vz-ba595901-8fb.b-cdn.net/2ac2ef47-c355-4e6b-a6e5-b101f61c5ccd/playlist.m3u8"
+          "url": "https://vz-ba595901-8fb.b-cdn.net/2ac2ef47-c355-4e6b-a6e5-b101f61c5ccd/playlist.m3u8",
+          "thumbnailUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/caminandes/gran-dillama.jpg"
         },
         {
           "id": "llamigos",
           "title": "Llamigos",
-          "url": "https://vz-ba595901-8fb.b-cdn.net/2c9e32d8-a949-42c9-b7da-49c57322961c/playlist.m3u8"
+          "url": "https://vz-ba595901-8fb.b-cdn.net/2c9e32d8-a949-42c9-b7da-49c57322961c/playlist.m3u8",
+          "thumbnailUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/caminandes/llamigos.jpg"
         }
-      ]
+      ],
+      "synopsis": "مغامرات قصيرة لِلاما اسمها كورو في باتاغونيا.",
+      "creditsUrl": "https://ruvanapp.github.io/lahza-demo-catalog/caminandes.html",
+      "posterUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/caminandes/poster.jpg",
+      "backdropUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/caminandes/gran-dillama.jpg"
     }
   ]
 }
