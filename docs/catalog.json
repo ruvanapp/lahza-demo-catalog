@@ -102,6 +102,67 @@
           "thumbnailUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/animation/the-day-i-helped-save-the-world.jpg"
         }
       ]
+    },
+    {
+      "id": "thors-forgotten-brother",
+      "title": "Thor’s Forgotten Brother: Rise of the Outcast",
+      "genre": "أكشن وفانتازيا",
+      "synopsis": "يخفي آندي إرثه الإلهي قبل أن تكشف اختبارات الفرسان قوته ويظهر ثور ولوكي.",
+      "description": "يخفي آندي إرثه الإلهي قبل أن تكشف اختبارات الفرسان قوته ويظهر ثور ولوكي.\nالدفعة الأولى تضم الأجزاء 01–10 من أصل ٥٩ جزءًا متساويًا بالوقت.\nمصدر النسخة: Stardust TV / Grand Theater\nhttps://www.youtube.com/watch?v=BY67qg_cy8Y",
+      "posterUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/series/thors-forgotten-brother.jpg",
+      "backdropUrl": "https://ruvanapp.github.io/lahza-demo-catalog/media/series/thors-forgotten-brother.jpg",
+      "episodes": [
+        {
+          "id": "part-01",
+          "title": "الجزء 01",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/4b03eb2b-5396-4aad-ac96-d00c24536e43/playlist.m3u8"
+        },
+        {
+          "id": "part-02",
+          "title": "الجزء 02",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/f0634de9-58d1-4de7-9596-cf2f8479744f/playlist.m3u8"
+        },
+        {
+          "id": "part-03",
+          "title": "الجزء 03",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/5011958e-44b1-4f69-accd-78a2f02487bd/playlist.m3u8"
+        },
+        {
+          "id": "part-04",
+          "title": "الجزء 04",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/b0b19f14-4f5f-4025-88c0-46e7df74829b/playlist.m3u8"
+        },
+        {
+          "id": "part-05",
+          "title": "الجزء 05",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/44990979-14c0-4c49-ab48-af873ee97e68/playlist.m3u8"
+        },
+        {
+          "id": "part-06",
+          "title": "الجزء 06",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/85baa514-d405-4618-aeb1-5774d9547f06/playlist.m3u8"
+        },
+        {
+          "id": "part-07",
+          "title": "الجزء 07",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/2635f984-6511-4193-a2af-e4beb27ce033/playlist.m3u8"
+        },
+        {
+          "id": "part-08",
+          "title": "الجزء 08",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/a2a3f442-7d62-43dc-ae13-03b2cebfc928/playlist.m3u8"
+        },
+        {
+          "id": "part-09",
+          "title": "الجزء 09",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/532e5ddb-2c16-4aee-b851-6c3dd1736247/playlist.m3u8"
+        },
+        {
+          "id": "part-10",
+          "title": "الجزء 10",
+          "url": "https://vz-ba595901-8fb.b-cdn.net/178da059-37e2-4bdf-8c8c-1c99b65199a4/playlist.m3u8"
+        }
+      ]
     }
   ]
 }
