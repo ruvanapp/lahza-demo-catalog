@@ -1,0 +1,25 @@
+name: Validate the public Lahza APK
+on:
+  push:
+    branches:
+      - lahza-dell-static
+    paths:
+      - .verify-outside
+permissions: {}
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify the HTTPS download against the original SHA-256
+        shell: bash
+        run: |
+          set -euo pipefail
+          apk="$RUNNER_TEMP/Lahza.apk"
+          status=$(curl --proto '=https' --fail --silent --show-error --max-time 30 \
+            --output "$apk" --write-out '%{http_code}' \
+            'https://lahza-download.adsmino.com/Lahza.apk')
+          test "$status" = 200
+          printf '%s  %s\n' \
+            319a49a4c015cc08aa3c291d3170be3821a626796ef2ae5a24f10d72431fdf0e "$apk" | sha256sum -c -
+          printf 'HTTPS status: %s; bytes: %s\n' "$status" "$(wc -c < "$apk")"
