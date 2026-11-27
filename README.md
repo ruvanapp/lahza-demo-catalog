@@ -10,21 +10,14 @@ The APK is the published 49,650-byte release artifact. SHA-256 is `319a49a4c015c
 
 ## Coolify and external routing
 
-Use a dedicated Coolify project and one new Compose resource. The only two
-containers are `lahza-web` and `lahza-tunnel`. They need only the automatic
-network for this resource. Keep Predefined Network off. The Compose file has
-no host port mappings, mounts, or persistent data.
+This branch supplies a single static NGINX service on internal port 80.
+It publishes no host ports and includes no tunnel credentials or volumes.
+Use the existing Cloudflare wildcard transport to the Coolify proxy, and
+create a domain scoped only to the new service, with the internal origin
+using HTTP on port 80. Cloudflare terminates the public HTTPS connection
+on `lahza-download.adsmino.com`. Leave the existing tunnel and DNS as they
+are.
 
-Create a separate Cloudflare Tunnel for this resource and enter its token
-as a new Coolify runtime secret called `LAHZA_TUNNEL_TOKEN`. Assign
-`lahza-download.adsmino.com` only after confirming there is no explicit
-existing route for that hostname. Set its origin service to
-`http://lahza-web:80`. Keep the current Coolify proxy, tunnels, Access
-policies, and applications in place.
-
-The outside-check workflow does not run on the first branch push. After
-the URL is live, committing a new `.verify-outside` marker to this branch
-triggers one download from a GitHub-hosted runner and checks the APK hash.
-
-- [Coolify service networking](https://coolify.io/docs/services/configuration/networking)
-- [Cloudflare Tunnel public hostnames](https://developers.cloudflare.com/tunnel/concepts/routing/)
+The outside-check workflow runs only after a commit updates
+`.verify-outside` on this branch. It independently downloads the APK
+from the public HTTPS endpoint and verifies its SHA-256 on a GitHub runner.

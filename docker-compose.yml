@@ -8,13 +8,3 @@ services:
       - "80"
     mem_limit: 64m
     cpus: 0.25
-  lahza-tunnel:
-    image: cloudflare/cloudflared:2026.11.2
-    command: tunnel --no-autoupdate run
-    restart: unless-stopped
-    environment:
-      TUNNEL_TOKEN: ${LAHZA_TUNNEL_TOKEN}
-    depends_on:
-      - lahza-web
-    mem_limit: 128m
-    cpus: 0.25
